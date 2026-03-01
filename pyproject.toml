@@ -1,0 +1,10 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hgnn_taf1111_hypergraph"
+version = "0.1.0"
+description = "Data Engineering & Hypergraph Construction module for click fraud detection"
+readme = "README.md"
+requires-python = ">=3.8"
